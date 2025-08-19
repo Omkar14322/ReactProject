@@ -1,0 +1,188 @@
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.top-bar {
+  position: fixed;       /* stays in place */
+  top: 0;                 /* sticks to very top of page */
+  left: 0;
+  width: 100%;            /* full width */
+  background-color: #28065e; /* background so it doesn’t blend with content */
+  color: #faf8f8;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  z-index: 1100;          /* above navbar */
+  border-bottom: 1px solid #ddd;
+}
+
+
+body {
+  margin-top: 80px; 
+}
+
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Navbar aligned with Top Bar */
+ .main-nav {
+  position: fixed;
+  top: 40px; /* height of top bar */
+   left: 0;
+  width: 100%;
+  background: white;
+  z-index: 1099;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px; /* matches left/right space */
+  border-bottom: 1px solid #ddd; 
+  color: black;
+ } 
+
+
+/* First Row Navbar */
+
+.main-nav ul{
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 20px;
+  list-style: none;
+  padding:  0;
+  margin: 0;
+}
+.main-nav li{
+  position: relative;
+}
+
+.main-nav a{
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 12px;
+}
+
+/* Second Row (Equal Spacing) */
+
+.sub-nav ul  {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-top: px ;
+  padding: 10px 0;
+  background: #f0efef;
+}
+
+
+
+.sub-nav a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 12px;
+}
+
+/* Dropdown */
+.dropdown{
+  justify-content: space-between;
+  margin-top: 2px;
+  padding: 2px;
+  right: 50px ;
+  text-align: center;
+}
+
+
+
+
+/* Hide dropdown menus by default */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  opacity: 0;
+  visibility:hidden;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  min-width: 180px;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+  padding: 0;
+  margin: 0;
+}
+
+/* Show dropdown only on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Dropdown link styling */
+.dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  background: #f0f0f0;
+}
+
+
+
+
+
+
+.hero {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.hero-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+  list-style: none;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  position: relative;
+  border-radius: .937000000001rem;
+  box-shadow: 2px 2px 7px 0px rgba(0 , 0, 0, .1);
+  padding-top:18px;
+}
+
+.trending-item {
+  text-align: center;
+}
+
+.footer {
+  background: #f4f4f4;
+  padding: 20px 0;
+  margin-top: 40px;
+}
